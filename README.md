@@ -1,7 +1,6 @@
 **Self-Evolving Universities: A Continual Learning Digital Twin and Multi-Agent Reasoning Framework for Adaptive Institutional Intelligence**
 
-Keywords: digital twin, continual learning, concept drift, multi-agent systems, Nash bargaining, higher education, resource allocation
-
+Keywords: Digital twin; Continual learning; Concept drift; Multi-agent systems; Nash bargaining; Higher education; Resource allocation
 
 **Overview**
 The repository contains synthetic data. No student, staff or institutional records were used, so no ethics approval was required. The simulator is not calibrated to any real university.
