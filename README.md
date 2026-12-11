@@ -1,6 +1,6 @@
 # Self-Evolving Universities
 
-Code and data for *Self-Evolving Universities: A Continual Learning Digital Twin and Multi-Agent Reasoning Framework for Institutional Intelligence*.
+Code and data for *Self-Evolving Universities: A Continual Learning Digital Twin and Multi-Agent Reasoning Framework for Adaptive Institutional Intelligence*.
 
 Everything here is synthetic. No student or institutional records were used, and the simulator is not calibrated to any real university.
 
