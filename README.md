@@ -1,5 +1,5 @@
-**Self-Evolving Universities: A Continual Learning Digital Twin and Multi-Agent Reasoning Framework for Adaptive Institutional Intelligence
-**
+**Self-Evolving Universities: A Continual Learning Digital Twin and Multi-Agent Reasoning Framework for Adaptive Institutional Intelligence**
+
 Keywords: digital twin, continual learning, concept drift, multi-agent systems, Nash bargaining, higher education, resource allocation
 
 
@@ -7,9 +7,11 @@ Keywords: digital twin, continual learning, concept drift, multi-agent systems, 
 The repository contains synthetic data. No student, staff or institutional records were used, so no ethics approval was required. The simulator is not calibrated to any real university.
 
 The Self-Evolving University (SEU) framework is a closed loop that plans a university's budget each term and learns from the outcome. It has three parts:
-A continual-learning digital twin. Regime-memory recursive Bayes (RMRB) works out which operating regime the university is in from each term's data. It updates only the matching expert, opens a new expert when none fits, and recalls a stored one when its regime returns. It keeps summary statistics, not student records.
-Multi-agent deliberation. Five role agents (academic, student success, research, finance, and equity and wellbeing) negotiate the budget. They solve a Nash bargaining problem by exchanging proposals and prices (consensus ADMM). The agents are mathematical optimizers, not language models, so every run is reproducible.
-A governance layer. A funding floor, a move limit on budget changes, and formula funding as the fallback.
+1. **A continual-learning digital twin.** Regime-memory recursive Bayes (RMRB) works out which operating regime the university is in from each term's data. It updates only the matching expert, opens a new expert when none fits, and recalls a stored one when its regime returns. It keeps summary statistics, not student records.
+
+2. **Multi-agent deliberation.** Five role agents (academic, student success, research, finance, and equity and wellbeing) negotiate the budget. They solve a Nash bargaining problem by exchanging proposals and prices (consensus ADMM). The agents are mathematical optimizers, not language models, so every run is reproducible.
+   
+3. **A governance layer.** A funding floor, a move limit on budget changes, and formula funding as the fallback.
 The framework is tested on UniSim, a synthetic university whose hidden regimes (stable, digital shift, cost of living, AI disruption) recur at unpredictable times. UniSim uses different equations from the twin, so the twin cannot succeed by copying the simulator.
 
 
