@@ -79,5 +79,3 @@ Runs are deterministic on one machine. Linear-algebra kernels differ between pro
 `data/students_seed00.csv.gz` holds the 118,453 student-term records of seed 0: standardised preparation, engagement, work hours and platform activity, two indicators (`disadvantaged`, `first_year`) and `retained`. Run `python 00_generate_data.py --all-students` in `scripts/` to write the other seeds.
 
 ## Licence
-
-MIT for code and data. Replace the author placeholder in `LICENSE` before publishing.
